@@ -1,0 +1,8 @@
+.metadata/
+.history/
+.settings/
+bin/
+target/
+*.class
+
+node_modules/
